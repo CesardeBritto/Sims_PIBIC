@@ -1,0 +1,10 @@
+Case: malhacqvAR0-2.5_nu0.263915
+Viscosidade (nu): 0.263915
+LeftWall - MeanNormalGradT: 8.00114728e+00
+RightWall - MeanNormalGradT: -8.00106897e+00
+LeftWall - MaxGradT_x: -9.08133
+LeftWall - Ypos: 4.03125
+RightWall - MaxGradT_x: -8.60252
+RightWall - Ypos: 3.15625
+Number of volumes: 14762
+Total runtime (s): 380

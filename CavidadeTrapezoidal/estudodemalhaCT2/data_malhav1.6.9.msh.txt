@@ -1,0 +1,12 @@
+Mesh: malhav1.6.9.msh
+Number of volumes: 139558
+Total runtime (seconds): 32441
+SurfaceFieldValues:
+  bottomWall: 7.41392892e+01  
+  topWall: -1.24956933e+01  
+  leftWall: -3.05932952e+01  
+  rightWall: -3.38877231e+01  
+  topCylinder: 2.56394558e+01  
+  bottomCylinder: 2.85175320e+01  
+  leftFin: 2.94893381e+01  
+  rightFin: 3.53556353e+01  

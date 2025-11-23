@@ -1,0 +1,52 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "1000/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    surfaceFieldValue_leftWall_avg
+    {
+        scalar
+        {
+            areaNormalAverage(leftWall,gradT) 5.066774070571538;
+        }
+    }
+    surfaceFieldValue_rightWall_avg
+    {
+        scalar
+        {
+            areaNormalAverage(rightWall,gradT) -5.066838005002087;
+        }
+    }
+    surfaceFieldValue_leftWall_max
+    {
+        vector
+        {
+            max(leftWall,gradT) ( -2.35443 0.426103 2.86602e-14 );
+        }
+    }
+    surfaceFieldValue_rightWall_max
+    {
+        vector
+        {
+            max(rightWall,gradT) ( -2.33938 0.602974 2.30614e-14 );
+        }
+    }
+}
+
+
+// ************************************************************************* //

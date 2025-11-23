@@ -1,0 +1,116 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+application     buoyantBoussinesqPimpleFoam;
+
+startFrom       startTime;
+
+startTime       0;
+
+stopAt          endTime;
+
+endTime         1500;
+
+deltaT          0.1;
+
+writeControl    runTime;
+
+writeInterval   100;
+
+purgeWrite      0;
+
+writeFormat     ascii;
+
+writePrecision  6;
+
+writeCompression off;
+
+timeFormat      general;
+
+timePrecision   6;
+
+runTimeModifiable true;
+
+adjustTimeStep  no;
+
+maxCo           0.5;
+
+functions
+{
+    grad1
+    {
+        type                grad;
+        libs                (fieldFunctionObjects);
+        field               T;
+        result              gradT;
+        enabled             true;
+        log                 true;
+        timeStart           0;
+        timeEnd             1500;
+        executeControl      timeStep;
+        executeInterval     100;
+        writeControl        timeStep;
+        writeInterval       100;
+    }
+
+    surfaceFieldValue_leftWall_avg
+    {
+        type                surfaceFieldValue;
+        libs                (fieldFunctionObjects);
+        fields              (gradT);
+        operation           areaNormalAverage;
+        regionType          patch;
+        name                leftWall;
+        writeFields         false;
+        writeToFile         true;
+        enabled             true;
+        log                 true;
+        scalingFactor       1.0;
+        writePrecision      8;
+        timeStart           0;
+        timeEnd             1500;
+        executeControl      timeStep;
+        executeInterval     100;
+        writeControl        timeStep;
+        writeInterval       100;
+    }
+
+    surfaceFieldValue_rightWall_avg
+    {
+        type                surfaceFieldValue;
+        libs                (fieldFunctionObjects);
+        fields              (gradT);
+        operation           areaNormalAverage;
+        regionType          patch;
+        name                rightWall;
+        writeFields         false;
+        writeToFile         true;
+        enabled             true;
+        log                 true;
+        scalingFactor       1.0;
+        writePrecision      8;
+        timeStart           0;
+        timeEnd             1500;
+        executeControl      timeStep;
+        executeInterval     100;
+        writeControl        timeStep;
+        writeInterval       100;
+    }
+
+}
+
+// ************************************************************************* //
+

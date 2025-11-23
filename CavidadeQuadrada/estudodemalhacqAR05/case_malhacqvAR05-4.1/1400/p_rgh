@@ -1,0 +1,146 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2312                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       volScalarField;
+    location    "1400";
+    object      p_rgh;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 2 -2 0 0 0 0];
+
+internalField   nonuniform List<scalar> 
+64
+(
+5.64032
+5.69528
+5.66477
+5.46005
+5.6314
+5.45391
+5.52724
+5.53923
+5.5448
+5.53297
+5.65283
+5.62861
+5.63601
+5.6122
+5.48214
+5.46823
+5.48228
+5.61162
+5.45948
+5.54694
+5.52537
+5.64033
+5.62811
+5.67908
+5.55958
+5.46074
+5.61751
+5.69069
+5.65106
+5.49331
+5.58211
+5.50869
+5.66146
+5.53028
+5.58945
+5.49248
+5.48257
+5.58892
+5.67199
+5.52855
+5.51147
+5.607
+5.48076
+5.568
+5.65318
+5.4886
+5.65352
+5.58447
+5.60096
+5.50178
+5.48179
+5.6577
+5.57699
+5.50887
+5.66463
+5.55477
+5.50774
+5.67312
+5.57727
+5.47752
+5.66173
+5.5538
+5.49658
+5.60031
+)
+;
+
+boundaryField
+{
+    frontandback
+    {
+        type            empty;
+    }
+    leftWall
+    {
+        type            fixedFluxPressure;
+        gradient        nonuniform List<scalar> 5(-0.0366762 -0.0117528 -0.0191931 -0.0199368 -0.0160129);
+        value           nonuniform List<scalar> 5(5.44508 5.52443 5.45665 5.50443 5.47919);
+    }
+    bottomWall
+    {
+        type            fixedFluxPressure;
+        gradient        uniform 0;
+        value           nonuniform List<scalar> 5(5.6314 5.53923 5.55958 5.61751 5.58892);
+    }
+    rightWall
+    {
+        type            fixedFluxPressure;
+        gradient        nonuniform List<scalar> 5(0.0040739 0.105773 0.0465185 0.00823038 0.0160127);
+        value           nonuniform List<scalar> 5(5.64129 5.72061 5.70062 5.65282 5.67537);
+    }
+    topWall
+    {
+        type            fixedFluxPressure;
+        gradient        uniform 0;
+        value           nonuniform List<scalar> 5(5.66477 5.46005 5.49331 5.58211 5.52855);
+    }
+    squareObstacle
+    {
+        type            fixedFluxPressure;
+        gradient        uniform 0;
+        value           nonuniform List<scalar> 
+12
+(
+5.66146
+5.53028
+5.58945
+5.49248
+5.51147
+5.607
+5.48076
+5.568
+5.65318
+5.4886
+5.65352
+5.58447
+)
+;
+    }
+}
+
+
+// ************************************************************************* //

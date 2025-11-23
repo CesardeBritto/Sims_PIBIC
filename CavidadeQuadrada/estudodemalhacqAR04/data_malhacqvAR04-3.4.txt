@@ -1,0 +1,9 @@
+Mesh: malhacqvAR04-3.4
+LeftWall - MeanNormalGradT: 6.44296150e+00
+RightWall - MeanNormalGradT: -6.44270774e+00
+LeftWall - MaxGradT_x: -12.075
+LeftWall - Ypos: 4.8125
+RightWall - MaxGradT_x: -12.1585
+RightWall - Ypos: 4.9375
+Number of volumes: 3174
+Total runtime (seconds): 87

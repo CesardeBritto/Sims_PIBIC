@@ -1,0 +1,10 @@
+Case: malhacqvAR05-4.5.msh_nu0.0834572
+Viscosidade (nu): 0.0834572
+LeftWall - MeanNormalGradT: 5.06677407e+00
+RightWall - MeanNormalGradT: -5.06683801e+00
+LeftWall - MaxGradT_x: -10.7062
+LeftWall - Ypos: 4.03125
+RightWall - MaxGradT_x: -10.3929
+RightWall - Ypos: 3.96875
+Number of volumes: 13438
+Total runtime (s): 290
